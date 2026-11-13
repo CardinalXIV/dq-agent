@@ -23,7 +23,7 @@ class AgentConfig:
     # Tool results longer than this are truncated before going back to the model
     # (the JSONL trace always keeps the full result).
     max_tool_result_chars: int = 6000  # DQ_AGENT_MAX_RESULT_CHARS
-    # How often a reply without a tool call is answered with a reminder.
+    # How many text-only replies in a row are answered with a reminder before giving up.
     max_nudges: int = 2
 
     @classmethod

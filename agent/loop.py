@@ -201,6 +201,7 @@ async def run_agent(
                     messages.append({"role": "user", "content": NUDGE})
                     continue
 
+                nudges = 0  # only consecutive text-only replies count
                 for call in calls:
                     name, arguments, error = _parse_call(call, known)
                     call_started = time.perf_counter()

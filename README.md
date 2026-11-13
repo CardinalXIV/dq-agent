@@ -199,16 +199,33 @@ the baseline alone.
 
 ### Results
 
-Not filled in: these come from running the eval on your own machine. Copy the summary table
-from `results/results.md`.
+One run of `dq-agent eval --models llama3.2:3b` on 2026-11-13: 3 datasets x 3 seeds, 3% error
+rate per type, 20-step cap. Apple M3 Pro, 18 GB RAM, Ollama 0.40.16.
 
 | System | Cases | Precision | Recall | F1 | Tool-call validity | Avg steps | Avg wall time (s) | Report saved |
 |---|---|---|---|---|---|---|---|---|
-| baseline (no LLM) | | | | | n/a | n/a | | n/a |
-| _model 1_ | | | | | | | | |
-| _model 2_ | | | | | | | | |
+| baseline (no LLM) | 9/9 | 0.86 | 0.97 | 0.91 | n/a | n/a | 0.0 | n/a |
+| llama3.2:3b | 9/9 | 0.11 | 0.43 | 0.17 | 0.38 | 7.8 | 58.5 | 6/9 |
 
-Machine and settings: _fill in (CPU/GPU, RAM, Ollama version, seeds, max steps)_.
+| System | null | duplicate | out_of_range | bad_date | invalid_category | broken_fk |
+|---|---|---|---|---|---|---|
+| baseline (no LLM) | P 1.00 / R 1.00 | P 0.71 / R 1.00 | P 0.62 / R 0.82 | P 1.00 / R 1.00 | P 1.00 / R 1.00 | P 1.00 / R 1.00 |
+| llama3.2:3b | P 0.01 / R 0.22 | P 0.12 / R 0.33 | P 1.00 / R 0.32 | P 1.00 / R 0.67 | P 1.00 / R 0.43 | P 1.00 / R 0.67 |
+
+The agent loses clearly to the baseline with this model. What the traces show:
+
+- **Precision** is sunk by two rule choices: `not_null` on the optional, mostly-empty columns
+  (`coupon_code`, `referral_code`, `maintenance_note`) and `unique` on the foreign-key column
+  `customer_id` in `orders`. Its range, date, category and foreign-key rules had no false
+  positives.
+- **Recall** is low because the model reports only a handful of rules per file and leaves most
+  columns unchecked. In 3 of 9 runs it never saved a report.
+- **Tool-call validity** is 0.38 because of `save_report`: 32 of the 33 invalid calls omitted
+  `path` or sent `findings` in the wrong shape, often repeatedly until the step cap.
+
+This is a single run of one 3B model with a prompt that has had one round of adjustment (a
+firmer reminder after text-only replies), so treat it as a starting point, not a verdict on
+the approach.
 
 ## Use the MCP server from another client
 

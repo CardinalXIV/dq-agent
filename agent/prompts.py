@@ -39,7 +39,8 @@ def user_prompt(dataset: str, max_steps: int) -> str:
 
 
 NUDGE = (
-    "You have not saved a report yet. Continue with a tool call; when your rules are ready, "
-    "call save_report."
+    "You have not saved a report yet, and text replies are ignored. Reply with a tool call only. "
+    "If you have decided on rules, call save_report now with path and findings, where findings "
+    'is a list like [{"rule": {"type": "not_null", "column": "id"}, "note": "..."}].'
 )
 LAST_STEP = "This is your last turn. Call save_report now with the rules you have."
