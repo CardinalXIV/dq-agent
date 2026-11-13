@@ -1,0 +1,506 @@
+[
+ {
+  "row": 6,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-10-20",
+  "injected": "20-10-2024"
+ },
+ {
+  "row": 6,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "DELIVERED"
+ },
+ {
+  "row": 11,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0012",
+  "injected": "C0613"
+ },
+ {
+  "row": 11,
+  "column": "order_id",
+  "error_type": "null",
+  "original": "10010",
+  "injected": null
+ },
+ {
+  "row": 16,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0057",
+  "injected": "C0557"
+ },
+ {
+  "row": 20,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-08-25",
+  "injected": "2024/08/25"
+ },
+ {
+  "row": 32,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10030",
+  "injected": "10030"
+ },
+ {
+  "row": 34,
+  "column": "quantity",
+  "error_type": "out_of_range",
+  "original": "5",
+  "injected": "71"
+ },
+ {
+  "row": 51,
+  "column": "order_id",
+  "error_type": "null",
+  "original": "10048",
+  "injected": null
+ },
+ {
+  "row": 61,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "edlivered"
+ },
+ {
+  "row": 94,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-02-05",
+  "injected": "20230205"
+ },
+ {
+  "row": 95,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0013",
+  "injected": "C0596"
+ },
+ {
+  "row": 98,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "67.12",
+  "injected": "2986.16"
+ },
+ {
+  "row": 109,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0018",
+  "injected": "C0363"
+ },
+ {
+  "row": 116,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-06-07",
+  "injected": "20230607"
+ },
+ {
+  "row": 123,
+  "column": "order_date",
+  "error_type": "null",
+  "original": "2023-11-07",
+  "injected": null
+ },
+ {
+  "row": 125,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10121",
+  "injected": "10121"
+ },
+ {
+  "row": 138,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "8.22",
+  "injected": "3460.06"
+ },
+ {
+  "row": 144,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-03-22",
+  "injected": "22.03.23"
+ },
+ {
+  "row": 147,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "3.47",
+  "injected": "4092.63"
+ },
+ {
+  "row": 158,
+  "column": "order_date",
+  "error_type": "null",
+  "original": "2023-12-12",
+  "injected": null
+ },
+ {
+  "row": 162,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10007",
+  "injected": "10007"
+ },
+ {
+  "row": 166,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "23.10",
+  "injected": "-1860.38"
+ },
+ {
+  "row": 167,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-01-16",
+  "injected": "16-01-2024"
+ },
+ {
+  "row": 174,
+  "column": "order_date",
+  "error_type": "null",
+  "original": "2023-03-03",
+  "injected": null
+ },
+ {
+  "row": 182,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0121",
+  "injected": "C0225"
+ },
+ {
+  "row": 195,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-11-07",
+  "injected": "07.11.23"
+ },
+ {
+  "row": 197,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0078",
+  "injected": "C0314"
+ },
+ {
+  "row": 200,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "44.49",
+  "injected": "5470.29"
+ },
+ {
+  "row": 222,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0108",
+  "injected": "C0478"
+ },
+ {
+  "row": 223,
+  "column": "order_id",
+  "error_type": "null",
+  "original": "10218",
+  "injected": null
+ },
+ {
+  "row": 239,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-08-02",
+  "injected": "2024-13-02"
+ },
+ {
+  "row": 244,
+  "column": "quantity",
+  "error_type": "out_of_range",
+  "original": "2",
+  "injected": "-13"
+ },
+ {
+  "row": 253,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0106",
+  "injected": "C0401"
+ },
+ {
+  "row": 253,
+  "column": "unit_price",
+  "error_type": "null",
+  "original": "10.52",
+  "injected": null
+ },
+ {
+  "row": 255,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10249",
+  "injected": "10249"
+ },
+ {
+  "row": 262,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-03-22",
+  "injected": "22/03/2023"
+ },
+ {
+  "row": 266,
+  "column": "customer_id",
+  "error_type": "null",
+  "original": "C0021",
+  "injected": null
+ },
+ {
+  "row": 266,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10260",
+  "injected": "10260"
+ },
+ {
+  "row": 267,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "112.45",
+  "injected": "4393.44"
+ },
+ {
+  "row": 276,
+  "column": "quantity",
+  "error_type": "null",
+  "original": "2",
+  "injected": null
+ },
+ {
+  "row": 282,
+  "column": "status",
+  "error_type": "null",
+  "original": "shipped",
+  "injected": null
+ },
+ {
+  "row": 283,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "18.18",
+  "injected": "5197.99"
+ },
+ {
+  "row": 297,
+  "column": "quantity",
+  "error_type": "out_of_range",
+  "original": "2",
+  "injected": "-50"
+ },
+ {
+  "row": 299,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10106",
+  "injected": "10106"
+ },
+ {
+  "row": 300,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "N/A"
+ },
+ {
+  "row": 301,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0023",
+  "injected": "C0242"
+ },
+ {
+  "row": 312,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2023-11-01",
+  "injected": "01.11.23"
+ },
+ {
+  "row": 314,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-08-05",
+  "injected": "05.08.24"
+ },
+ {
+  "row": 314,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10070",
+  "injected": "10070"
+ },
+ {
+  "row": 328,
+  "column": "unit_price",
+  "error_type": "out_of_range",
+  "original": "44.71",
+  "injected": "3270.59"
+ },
+ {
+  "row": 330,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0028",
+  "injected": "C0220"
+ },
+ {
+  "row": 332,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10324",
+  "injected": "10324"
+ },
+ {
+  "row": 338,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "Delivered"
+ },
+ {
+  "row": 339,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10331",
+  "injected": "10331"
+ },
+ {
+  "row": 348,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10017",
+  "injected": "10017"
+ },
+ {
+  "row": 353,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10200",
+  "injected": "10200"
+ },
+ {
+  "row": 355,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "DELIVERED"
+ },
+ {
+  "row": 366,
+  "column": "quantity",
+  "error_type": "out_of_range",
+  "original": "1",
+  "injected": "-47"
+ },
+ {
+  "row": 366,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "shipped",
+  "injected": "shippe"
+ },
+ {
+  "row": 377,
+  "column": "order_id",
+  "error_type": "duplicate",
+  "original": "10366",
+  "injected": "10366"
+ },
+ {
+  "row": 380,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0037",
+  "injected": "C0635"
+ },
+ {
+  "row": 380,
+  "column": "order_date",
+  "error_type": "bad_date",
+  "original": "2024-01-27",
+  "injected": "2024-13-27"
+ },
+ {
+  "row": 382,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "deliveredx"
+ },
+ {
+  "row": 383,
+  "column": "customer_id",
+  "error_type": "broken_fk",
+  "original": "C0107",
+  "injected": "C0496"
+ },
+ {
+  "row": 384,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "DELIVERED"
+ },
+ {
+  "row": 394,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "delivere"
+ },
+ {
+  "row": 398,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "N/A"
+ },
+ {
+  "row": 400,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "shipped",
+  "injected": "shippe"
+ },
+ {
+  "row": 404,
+  "column": "order_date",
+  "error_type": "null",
+  "original": "2024-01-25",
+  "injected": null
+ },
+ {
+  "row": 404,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "delivered",
+  "injected": "unknown"
+ },
+ {
+  "row": 410,
+  "column": "unit_price",
+  "error_type": "null",
+  "original": "126.10",
+  "injected": null
+ }
+]

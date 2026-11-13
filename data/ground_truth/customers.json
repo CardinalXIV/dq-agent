@@ -1,0 +1,317 @@
+[
+ {
+  "row": 1,
+  "column": "customer_id",
+  "error_type": "null",
+  "original": "C0001",
+  "injected": null
+ },
+ {
+  "row": 2,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "62",
+  "injected": "-124"
+ },
+ {
+  "row": 6,
+  "column": "country",
+  "error_type": "null",
+  "original": "BR",
+  "injected": null
+ },
+ {
+  "row": 23,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0023",
+  "injected": "C0023"
+ },
+ {
+  "row": 24,
+  "column": "email",
+  "error_type": "null",
+  "original": "dev.dubois24@example.com",
+  "injected": null
+ },
+ {
+  "row": 25,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2023-05-15",
+  "injected": "2023/05/15"
+ },
+ {
+  "row": 27,
+  "column": "plan",
+  "error_type": "null",
+  "original": "pro",
+  "injected": null
+ },
+ {
+  "row": 28,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "basic",
+  "injected": "basicx"
+ },
+ {
+  "row": 41,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "75",
+  "injected": "160"
+ },
+ {
+  "row": 46,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2021-08-29",
+  "injected": "29.08.21"
+ },
+ {
+  "row": 93,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0092",
+  "injected": "C0092"
+ },
+ {
+  "row": 101,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2021-07-31",
+  "injected": "2021-13-31"
+ },
+ {
+  "row": 112,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "free",
+  "injected": "FREE"
+ },
+ {
+  "row": 121,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0013",
+  "injected": "C0013"
+ },
+ {
+  "row": 124,
+  "column": "customer_id",
+  "error_type": "null",
+  "original": "C0122",
+  "injected": null
+ },
+ {
+  "row": 146,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "free",
+  "injected": "Free"
+ },
+ {
+  "row": 148,
+  "column": "email",
+  "error_type": "null",
+  "original": "ben.patel146@example.com",
+  "injected": null
+ },
+ {
+  "row": 157,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "basic",
+  "injected": "unknown"
+ },
+ {
+  "row": 171,
+  "column": "customer_id",
+  "error_type": "null",
+  "original": "C0168",
+  "injected": null
+ },
+ {
+  "row": 183,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "78",
+  "injected": "166"
+ },
+ {
+  "row": 191,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0187",
+  "injected": "C0187"
+ },
+ {
+  "row": 207,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "63",
+  "injected": "-68"
+ },
+ {
+  "row": 207,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0080",
+  "injected": "C0080"
+ },
+ {
+  "row": 207,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "basic",
+  "injected": "Basic"
+ },
+ {
+  "row": 222,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "67",
+  "injected": "292"
+ },
+ {
+  "row": 234,
+  "column": "plan",
+  "error_type": "invalid_category",
+  "original": "basic",
+  "injected": "BASIC"
+ },
+ {
+  "row": 236,
+  "column": "age",
+  "error_type": "null",
+  "original": "56",
+  "injected": null
+ },
+ {
+  "row": 237,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2022-06-18",
+  "injected": "18/06/2022"
+ },
+ {
+  "row": 243,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2024-10-22",
+  "injected": "2024-13-22"
+ },
+ {
+  "row": 244,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2022-09-20",
+  "injected": "2022-13-20"
+ },
+ {
+  "row": 246,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2022-07-23",
+  "injected": "2022-13-23"
+ },
+ {
+  "row": 248,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "83",
+  "injected": "-132"
+ },
+ {
+  "row": 251,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0053",
+  "injected": "C0053"
+ },
+ {
+  "row": 255,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0249",
+  "injected": "C0249"
+ },
+ {
+  "row": 261,
+  "column": "name",
+  "error_type": "null",
+  "original": "Rosa Jensen",
+  "injected": null
+ },
+ {
+  "row": 264,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0005",
+  "injected": "C0005"
+ },
+ {
+  "row": 270,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "38",
+  "injected": "247"
+ },
+ {
+  "row": 270,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2024-07-13",
+  "injected": "Jul 13, 2024"
+ },
+ {
+  "row": 274,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "70",
+  "injected": "215"
+ },
+ {
+  "row": 275,
+  "column": "signup_date",
+  "error_type": "bad_date",
+  "original": "2024-10-27",
+  "injected": "27/10/2024"
+ },
+ {
+  "row": 277,
+  "column": "country",
+  "error_type": "invalid_category",
+  "original": "GB",
+  "injected": "N/A"
+ },
+ {
+  "row": 286,
+  "column": "country",
+  "error_type": "invalid_category",
+  "original": "GB",
+  "injected": "BG"
+ },
+ {
+  "row": 289,
+  "column": "customer_id",
+  "error_type": "duplicate",
+  "original": "C0151",
+  "injected": "C0151"
+ },
+ {
+  "row": 303,
+  "column": "age",
+  "error_type": "out_of_range",
+  "original": "62",
+  "injected": "240"
+ },
+ {
+  "row": 307,
+  "column": "country",
+  "error_type": "invalid_category",
+  "original": "US",
+  "injected": "N/A"
+ }
+]

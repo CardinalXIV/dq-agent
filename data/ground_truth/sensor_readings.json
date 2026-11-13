@@ -1,0 +1,632 @@
+[
+ {
+  "row": 4,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "40.4",
+  "injected": null
+ },
+ {
+  "row": 8,
+  "column": "humidity_pct",
+  "error_type": "out_of_range",
+  "original": "42.8",
+  "injected": "328.53"
+ },
+ {
+  "row": 15,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "9",
+  "injected": "9"
+ },
+ {
+  "row": 31,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D19",
+  "injected": "D300"
+ },
+ {
+  "row": 40,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-05 05:47:46",
+  "injected": "2024/03/05"
+ },
+ {
+  "row": 42,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D07",
+  "injected": "D296"
+ },
+ {
+  "row": 42,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "21",
+  "injected": "21"
+ },
+ {
+  "row": 42,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-02 08:35:17",
+  "injected": "02.03.24"
+ },
+ {
+  "row": 47,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "unknown"
+ },
+ {
+  "row": 64,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D08",
+  "injected": "D83"
+ },
+ {
+  "row": 72,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "warn",
+  "injected": "awrn"
+ },
+ {
+  "row": 76,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "ko"
+ },
+ {
+  "row": 92,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "87",
+  "injected": "87"
+ },
+ {
+  "row": 95,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-09 20:46:11",
+  "injected": "09/03/2024"
+ },
+ {
+  "row": 107,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D12",
+  "injected": "D464"
+ },
+ {
+  "row": 112,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D03",
+  "injected": "D133"
+ },
+ {
+  "row": 116,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "ko"
+ },
+ {
+  "row": 118,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-21 18:29:30",
+  "injected": "2024-13-21 18:29:30"
+ },
+ {
+  "row": 132,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "25.4",
+  "injected": null
+ },
+ {
+  "row": 135,
+  "column": "temperature_c",
+  "error_type": "out_of_range",
+  "original": "13.7",
+  "injected": "248.84"
+ },
+ {
+  "row": 137,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "OK"
+ },
+ {
+  "row": 140,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "Ok"
+ },
+ {
+  "row": 159,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "OK"
+ },
+ {
+  "row": 185,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-30 14:07:33",
+  "injected": "03/30/2024"
+ },
+ {
+  "row": 189,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-18 07:47:09",
+  "injected": "18.03.24"
+ },
+ {
+  "row": 193,
+  "column": "recorded_at",
+  "error_type": "null",
+  "original": "2024-03-09 00:34:52",
+  "injected": null
+ },
+ {
+  "row": 194,
+  "column": "battery_pct",
+  "error_type": "out_of_range",
+  "original": "40",
+  "injected": "338"
+ },
+ {
+  "row": 195,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "51.5",
+  "injected": null
+ },
+ {
+  "row": 209,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "38",
+  "injected": "38"
+ },
+ {
+  "row": 216,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-14 18:50:44",
+  "injected": "14-03-2024"
+ },
+ {
+  "row": 217,
+  "column": "temperature_c",
+  "error_type": "null",
+  "original": "20.7",
+  "injected": null
+ },
+ {
+  "row": 233,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D19",
+  "injected": "D227"
+ },
+ {
+  "row": 234,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D13",
+  "injected": "D164"
+ },
+ {
+  "row": 237,
+  "column": "status",
+  "error_type": "null",
+  "original": "ok",
+  "injected": null
+ },
+ {
+  "row": 244,
+  "column": "battery_pct",
+  "error_type": "out_of_range",
+  "original": "22",
+  "injected": "253"
+ },
+ {
+  "row": 247,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-08 00:51:50",
+  "injected": "08/03/2024"
+ },
+ {
+  "row": 253,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D05",
+  "injected": "D429"
+ },
+ {
+  "row": 254,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "unknown"
+ },
+ {
+  "row": 258,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "OK"
+ },
+ {
+  "row": 259,
+  "column": "humidity_pct",
+  "error_type": "out_of_range",
+  "original": "63.3",
+  "injected": "-120.53"
+ },
+ {
+  "row": 260,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "250",
+  "injected": "250"
+ },
+ {
+  "row": 261,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "251",
+  "injected": "251"
+ },
+ {
+  "row": 262,
+  "column": "humidity_pct",
+  "error_type": "out_of_range",
+  "original": "65.3",
+  "injected": "378.51"
+ },
+ {
+  "row": 270,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "35.2",
+  "injected": null
+ },
+ {
+  "row": 277,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-02 11:11:32",
+  "injected": "03/02/2024"
+ },
+ {
+  "row": 295,
+  "column": "temperature_c",
+  "error_type": "out_of_range",
+  "original": "7.5",
+  "injected": "-177.85"
+ },
+ {
+  "row": 298,
+  "column": "battery_pct",
+  "error_type": "null",
+  "original": "45",
+  "injected": null
+ },
+ {
+  "row": 314,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "303",
+  "injected": "303"
+ },
+ {
+  "row": 321,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "OK"
+ },
+ {
+  "row": 328,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D19",
+  "injected": "D205"
+ },
+ {
+  "row": 334,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "323",
+  "injected": "323"
+ },
+ {
+  "row": 334,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "warn",
+  "injected": "war"
+ },
+ {
+  "row": 346,
+  "column": "humidity_pct",
+  "error_type": "out_of_range",
+  "original": "46.1",
+  "injected": "199.95"
+ },
+ {
+  "row": 362,
+  "column": "recorded_at",
+  "error_type": "null",
+  "original": "2024-03-15 03:26:08",
+  "injected": null
+ },
+ {
+  "row": 363,
+  "column": "temperature_c",
+  "error_type": "out_of_range",
+  "original": "17.9",
+  "injected": "80.35"
+ },
+ {
+  "row": 365,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D04",
+  "injected": "D499"
+ },
+ {
+  "row": 370,
+  "column": "battery_pct",
+  "error_type": "out_of_range",
+  "original": "19",
+  "injected": "381"
+ },
+ {
+  "row": 377,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "132",
+  "injected": "132"
+ },
+ {
+  "row": 385,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-11 04:18:54",
+  "injected": "Mar 11, 2024"
+ },
+ {
+  "row": 390,
+  "column": "battery_pct",
+  "error_type": "out_of_range",
+  "original": "94",
+  "injected": "213"
+ },
+ {
+  "row": 392,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "Ok"
+ },
+ {
+  "row": 393,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D05",
+  "injected": "D425"
+ },
+ {
+  "row": 393,
+  "column": "recorded_at",
+  "error_type": "null",
+  "original": "2024-03-20 03:27:40",
+  "injected": null
+ },
+ {
+  "row": 400,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D20",
+  "injected": "D164"
+ },
+ {
+  "row": 407,
+  "column": "battery_pct",
+  "error_type": "out_of_range",
+  "original": "11",
+  "injected": "123"
+ },
+ {
+  "row": 413,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D16",
+  "injected": "D313"
+ },
+ {
+  "row": 414,
+  "column": "status",
+  "error_type": "null",
+  "original": "ok",
+  "injected": null
+ },
+ {
+  "row": 415,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "403",
+  "injected": "403"
+ },
+ {
+  "row": 419,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-09 19:30:11",
+  "injected": "20240309"
+ },
+ {
+  "row": 425,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D06",
+  "injected": "D333"
+ },
+ {
+  "row": 426,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "414",
+  "injected": "414"
+ },
+ {
+  "row": 432,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "24.9",
+  "injected": null
+ },
+ {
+  "row": 435,
+  "column": "temperature_c",
+  "error_type": "null",
+  "original": "11.8",
+  "injected": null
+ },
+ {
+  "row": 436,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "311",
+  "injected": "311"
+ },
+ {
+  "row": 442,
+  "column": "device_id",
+  "error_type": "broken_fk",
+  "original": "D20",
+  "injected": "D297"
+ },
+ {
+  "row": 445,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "151",
+  "injected": "151"
+ },
+ {
+  "row": 448,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-29 12:53:46",
+  "injected": "29/03/2024"
+ },
+ {
+  "row": 449,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "warn",
+  "injected": "N/A"
+ },
+ {
+  "row": 450,
+  "column": "reading_id",
+  "error_type": "null",
+  "original": "436",
+  "injected": null
+ },
+ {
+  "row": 462,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "warn",
+  "injected": "N/A"
+ },
+ {
+  "row": 462,
+  "column": "temperature_c",
+  "error_type": "out_of_range",
+  "original": "26.9",
+  "injected": "263.24"
+ },
+ {
+  "row": 468,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "454",
+  "injected": "454"
+ },
+ {
+  "row": 475,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-04 03:43:14",
+  "injected": "2024/03/04"
+ },
+ {
+  "row": 477,
+  "column": "status",
+  "error_type": "invalid_category",
+  "original": "ok",
+  "injected": "unknown"
+ },
+ {
+  "row": 479,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-18 13:54:39",
+  "injected": "2024-13-18 13:54:39"
+ },
+ {
+  "row": 486,
+  "column": "humidity_pct",
+  "error_type": "out_of_range",
+  "original": "38.4",
+  "injected": "-298.55"
+ },
+ {
+  "row": 489,
+  "column": "humidity_pct",
+  "error_type": "null",
+  "original": "32.8",
+  "injected": null
+ },
+ {
+  "row": 499,
+  "column": "recorded_at",
+  "error_type": "bad_date",
+  "original": "2024-03-02 23:43:57",
+  "injected": "02.03.24"
+ },
+ {
+  "row": 500,
+  "column": "reading_id",
+  "error_type": "duplicate",
+  "original": "486",
+  "injected": "486"
+ },
+ {
+  "row": 513,
+  "column": "temperature_c",
+  "error_type": "out_of_range",
+  "original": "13.9",
+  "injected": "91.77"
+ }
+]
