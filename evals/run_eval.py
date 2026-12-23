@@ -169,6 +169,9 @@ async def run_eval(
     unknown = set(names) - set(DATASETS)
     if unknown:
         raise ValueError(f"unknown datasets {sorted(unknown)}; choose from {list(DATASETS)}")
+    # Checked before the (long) run: results of an earlier run are never overwritten.
+    if (out_dir / "results.md").exists() or (out_dir / "results.json").exists():
+        raise FileExistsError(f"{out_dir} already holds eval results; choose a new --out")
 
     unavailable: dict[str, str] = {}
     if models and model_factory is None:

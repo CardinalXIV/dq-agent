@@ -49,7 +49,7 @@ flowchart LR
     TRUTH --> METRICS
     BASE --> METRICS
     LOOP -. "final rules" .-> METRICS
-    METRICS --> RESULTS[("results/results.md")]
+    METRICS --> RESULTS[("results/*/results.md")]
 ```
 
 One run looks like this:
@@ -80,7 +80,7 @@ One run looks like this:
 | `evals/run_eval.py` | Full evaluation, writes `results/` |
 | `tests/` | pytest suite; needs no Ollama |
 | `data/` | Sample output of `dq-agent generate` (clean, dirty, ground truth) |
-| `results/` | Written by `dq-agent eval` (git-ignored) |
+| `results/` | One folder per `dq-agent eval` run; the `results.md` summaries are committed |
 
 ### Rules
 
@@ -166,9 +166,12 @@ uv run dq-agent generate
 uv run dq-agent eval --models llama3.2:3b,qwen3:4b
 ```
 
-This runs the baseline and every listed model on 3 datasets x 3 seeds and writes
-`results/results.md` and `results/results.json`. Models that are not pulled, or an Ollama
-that is not running, show up as skipped rows; nothing is estimated. Use `--seeds`,
+This runs the baseline and every listed model on 3 datasets x 3 seeds and writes a new
+folder `results/<date>_<time>[-label]/`: `results.md` (the tables, committed to git),
+`results.json` (raw per-run records) and `work/` (the generated cases, traces and reports);
+the last two are git-ignored. Name the folder with `--label`, or pick one with `--out`; an
+eval never writes into a folder that already holds results. Models that are not pulled, or
+an Ollama that is not running, show up as skipped rows; nothing is estimated. Use `--seeds`,
 `--datasets`, `--error-rate` and `--max-steps` to change the setup, and `--models ""` for
 the baseline alone.
 
@@ -200,7 +203,8 @@ the baseline alone.
 ### Results
 
 One run of `dq-agent eval --models llama3.2:3b` on 2026-11-13: 3 datasets x 3 seeds, 3% error
-rate per type, 20-step cap. Apple M3 Pro, 18 GB RAM, Ollama 0.40.16.
+rate per type, 20-step cap. Apple M3 Pro, 18 GB RAM, Ollama 0.40.16. Full tables:
+[results/2026-11-13_1747-llama3.2_3b/results.md](results/2026-11-13_1747-llama3.2_3b/results.md).
 
 | System | Cases | Precision | Recall | F1 | Tool-call validity | Avg steps | Avg wall time (s) | Report saved |
 |---|---|---|---|---|---|---|---|---|

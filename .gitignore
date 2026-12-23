@@ -9,6 +9,7 @@ dist/
 traces/
 reports/
 data/eval/
-results/*
-!results/.gitkeep
+# eval runs: the results.md summaries are committed; raw JSON and cases/traces are not
+results/**/*.json
+results/**/work/
 .DS_Store
