@@ -87,18 +87,31 @@ def cmd_eval(args: argparse.Namespace) -> int:
     models = [m.strip() for m in args.models.split(",") if m.strip()]
     seeds = [int(s) for s in args.seeds.split(",") if s.strip()]
     datasets = [d.strip() for d in args.datasets.split(",") if d.strip()] if args.datasets else None
-    runs = asyncio.run(
-        run_eval(
-            models,
-            seeds=seeds,
-            out_dir=Path(args.out),
-            work_dir=Path(args.work_dir),
-            config=_config(args),
-            error_rate=args.error_rate,
-            datasets=datasets,
+    out = Path(args.out) if args.out else default_eval_dir(args.label)
+    try:
+        runs = asyncio.run(
+            run_eval(
+                models,
+                seeds=seeds,
+                out_dir=out,
+                work_dir=Path(args.work_dir) if args.work_dir else out / "work",
+                config=_config(args),
+                error_rate=args.error_rate,
+                datasets=datasets,
+            )
         )
-    )
+    except FileExistsError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
     return 0 if all(r.status == "ok" for r in runs) else 1
+
+
+def default_eval_dir(label: str | None = None, now: datetime | None = None) -> Path:
+    """``results/<date>_<time>[-label]``: every eval run gets its own folder."""
+    name = (now or datetime.now()).strftime("%Y-%m-%d_%H%M")
+    if label:
+        name += "-" + "".join(c if c.isalnum() or c in "._-" else "-" for c in label)
+    return Path("results") / name
 
 
 def cmd_generate(args: argparse.Namespace) -> int:
@@ -146,9 +159,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--datasets", help="comma-separated subset of: customers,orders,sensor_readings"
     )
     ev.add_argument("--error-rate", type=float, default=0.03, help="share of rows per error type")
-    ev.add_argument("--out", default="results")
     ev.add_argument(
-        "--work-dir", default="data/eval", help="where eval cases and traces are written"
+        "--out", help="results folder (default results/<date>_<time>[-label]); must be new"
+    )
+    ev.add_argument("--label", help="suffix for the default results folder, e.g. clearer-errors")
+    ev.add_argument(
+        "--work-dir", help="where eval cases and traces are written (default <out>/work)"
     )
     common(ev)
     ev.set_defaults(func=cmd_eval)

@@ -126,6 +126,33 @@ def test_cli_eval_baseline_only(tmp_path, capsys):
     assert "sensor_readings seed=0 baseline" in capsys.readouterr().out
 
 
+def test_cli_eval_never_overwrites_earlier_results(tmp_path, capsys):
+    out = tmp_path / "r"
+    out.mkdir()
+    (out / "results.md").write_text("earlier run")
+    args = ["eval", "--seeds", "0", "--datasets", "sensor_readings", "--out", str(out)]
+    assert cli.main(args) == 2
+    assert "already holds eval results" in capsys.readouterr().err
+    assert (out / "results.md").read_text() == "earlier run"
+    assert not (out / "work").exists()  # refused before any case was written
+
+
+def test_cli_eval_defaults_to_a_dated_folder_with_its_own_work_dir(tmp_path, monkeypatch):
+    from datetime import datetime
+
+    stamp = datetime(2026, 12, 23, 9, 5)
+    assert cli.default_eval_dir(now=stamp) == Path("results/2026-12-23_0905")
+    assert cli.default_eval_dir("clearer errors/v2", now=stamp) == Path(
+        "results/2026-12-23_0905-clearer-errors-v2"
+    )
+    monkeypatch.chdir(tmp_path)
+    assert cli.main(["eval", "--seeds", "0", "--datasets", "sensor_readings", "--label", "t"]) == 0
+    (run_dir,) = (tmp_path / "results").iterdir()
+    assert run_dir.name.endswith("-t")
+    assert (run_dir / "results.md").is_file() and (run_dir / "results.json").is_file()
+    assert (run_dir / "work" / "sensor_readings" / "seed0").is_dir()
+
+
 def test_cli_generate_and_baseline_run(tmp_path, capsys):
     assert cli.main(["generate", "--out", str(tmp_path / "data")]) == 0
     csv = tmp_path / "data" / "dirty" / "orders" / "orders.csv"
